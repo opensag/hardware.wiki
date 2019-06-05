@@ -49,7 +49,7 @@ Press a key to run the command:
 备注：uboot要有防呆校验机制，任何时候不允许烧坏.
 
 3、分区
-Press a key to run the command: 5
+Press a key to run the command: 3
 
 ————需提示是否格式化分区（缺省5秒，选择N退出）
 
@@ -63,6 +63,6 @@ Press a key to run the command: 4
 ————降SN烧入到/opt/etc/box.sn（缺省5秒，选择N退出）
 
 5、烧入Mac
-Press a key to run the command: 3
+Press a key to run the command: 5
 
 ————厂商实现，保持4跳（wan0,wan1,lan和wifi）
