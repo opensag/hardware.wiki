@@ -52,6 +52,7 @@ Press a key to run the command:
 Press a key to run the command: 5
 
 ————需提示是否格式化分区（缺省5秒，选择N退出）
+
 缺省分区（4G）：1G（主分区）、DATA(2.5G)和Recovry(剩余)
 
 缺省分区（8G）：1G（主分区）、DATA(6.5G)和Recovry(剩余)
